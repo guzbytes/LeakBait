@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  leaky-app:
+    build: .
+    environment:
+      - DB_PASSWORD=VeryLeakyDockerPassword!
+      - AWS_ACCESS_KEY_ID=AKIADOCKERFAKE0001
+      - AWS_SECRET_ACCESS_KEY=DockerFakeSecretAccessKey123456789
+    ports:
+      - "8080:8080"
